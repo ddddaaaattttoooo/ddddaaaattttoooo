@@ -1,6 +1,6 @@
 ### hey, i'm dato
 
-i make linux stuff, phone stuff and whatever else i feel like. mostly because i needed it, or because it was funny.
+my first project was a joke script. now i'm making my own linux. no idea how that happened.
 
 <p align="center"><a href="https://github.com/ddddaaaattttoooo/nateli"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ddddaaaattttoooo/nateli/main/art/nateli-wordmark-dark.png"><img src="https://raw.githubusercontent.com/ddddaaaattttoooo/nateli/main/art/nateli-wordmark-light.png" width="460" alt="Nateli Linux"></picture></a><br>my own linux, built on void</p>
 
