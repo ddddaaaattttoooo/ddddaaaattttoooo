@@ -1,8 +1,8 @@
 ### hey, i'm dato
 
-my first project was a joke script. now i'm making my own linux. no idea how that happened.
+first it was a joke script, now i'm working on my own linux distro
 
-<p align="center"><a href="https://github.com/ddddaaaattttoooo/nateli"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ddddaaaattttoooo/nateli/main/art/nateli-wordmark-dark.png"><img src="https://raw.githubusercontent.com/ddddaaaattttoooo/nateli/main/art/nateli-wordmark-light.png" width="460" alt="Nateli Linux"></picture></a><br>my own linux, built on void</p>
+<p align="center"><a href="https://github.com/ddddaaaattttoooo/nateli"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ddddaaaattttoooo/nateli/main/art/nateli-wordmark-dark.png"><img src="https://raw.githubusercontent.com/ddddaaaattttoooo/nateli/main/art/nateli-wordmark-light.png" width="460" alt="Nateli Linux"></picture></a><br>my own linux distro, built on void</p>
 
 | | |
 |:---:|:---:|
