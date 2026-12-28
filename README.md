@@ -2,6 +2,11 @@
 
 first it was a joke script, now i'm working on my own linux distro
 
+- from georgia (the country, not the state) 🇬🇪
+- i use void btw
+- i like old tech: psp, ipod, blackberry, mp3 players
+- i made my great grandma her own phone home screen
+
 <p align="center"><a href="https://github.com/ddddaaaattttoooo/nateli"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ddddaaaattttoooo/nateli/main/art/nateli-wordmark-dark.png"><img src="https://raw.githubusercontent.com/ddddaaaattttoooo/nateli/main/art/nateli-wordmark-light.png" width="460" alt="Nateli Linux"></picture></a><br>my own linux distro, built on void</p>
 
 | | |
